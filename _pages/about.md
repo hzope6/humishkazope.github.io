@@ -52,7 +52,7 @@ I’ve also spent time at Joby Aviation and Rippling where I built transformer-b
       Multi-Turn RL Makes Small Language Model Competitive for Optimization Modeling
     </h4>
     <p>
-      Xinzhi Zhang, Zeyi Chen, **Humishka Zope**, Hugo Barbalho, Konstantina Mellou, Marco Molinaro, Janardhan (Jana) Kulkarni, Ishai Menache, Sirui Li  
+      Xinzhi Zhang, Zeyi Chen, <strong>Humishka Zope</strong>, Hugo Barbalho, Konstantina Mellou, Marco Molinaro, Janardhan (Jana) Kulkarni, Ishai Menache, Sirui Li  
     </p>
     <p>
       <a href="https://www.arxiv.org/abs/2509.22979">NeurIPS 2026</a>
@@ -82,7 +82,7 @@ I’ve also spent time at Joby Aviation and Rippling where I built transformer-b
       Verbalizing LLMs' Assumptions to Explain and Control Sycophancy
     </h4>
     <p>
-      Myra Cheng, Isabel Sieh, **Humishka Zope**, Sunny Yu, Lujain Ibrahim, Aryaman Arora, Jared Moore, Desmond Ong, Dan Jurafsky, Diyi Yang
+      Myra Cheng, Isabel Sieh, <strong>Humishka Zope</strong>, Sunny Yu, Lujain Ibrahim, Aryaman Arora, Jared Moore, Desmond Ong, Dan Jurafsky, Diyi Yang
     </p>
     <p>
       <a href="https://arxiv.org/abs/2604.03058">COLM 2026</a>
