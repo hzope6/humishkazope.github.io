@@ -37,7 +37,7 @@ I’ve also spent time at Joby Aviation and Rippling, where I built transformer-
 - (June, 2025) Co-presented at Stanford NLP Group on Future of Work with AI Agents.
 - (March, 2024) Honored to co-host the annual Faculty Dinner for [Stanford Women in Computer Science](https://stanfordwomenincomputerscience.com)!
 
-## Projects
+## Papers
 
 <div style="font-size:0.92rem; line-height:1.45;">
 
