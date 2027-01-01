@@ -3,8 +3,8 @@
 # -----------------------------------------------------------------------------
 
 title: blank # the website title (if blank, full name will be used instead)
-first_name: Humishka 
-middle_name: 
+first_name: Humishka
+middle_name:
 last_name: Zope
 contact_note: >
   you can reach me at zope at stanford dot edu
@@ -622,7 +622,6 @@ third_party_libraries:
 jekyll_get_json:
   - data: resume
     json: /Users/saron/Documents/GitHub/saronsamuel.github.io/_pages/final_cv.pdf
-
 # jsonresume:
 #   - basics
 #   - work
