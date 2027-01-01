@@ -25,7 +25,7 @@ latest_posts:
 
 I’m a **ML Research Engineer at Apple**, working on ML for search and information retrieval for Apple Media Products.
 
-I received my MS and BS in computer science from Stanford University, where I did research in the **Stanford NLP Group** under Dan Jurafsky & Diyi Yang, focused on LLM alignment and social NLP. I was a Research Intern at **Microsoft Research** where I worked on LLM post-training to [improve math reasoning capabilities for optimization formulation](https://www.arxiv.org/abs/2509.22979). I also co-led [Future of Work with AI Agents](https://arxiv.org/abs/2506.06576) at Stanford. My work has been in ICLR, NeurIPS, Forbes, Amazon Science, and more.
+I received my MS and BS in computer science from Stanford University, where I did research in the **Stanford NLP Group** under Dan Jurafsky & Diyi Yang, focused on LLM alignment and social NLP. I was a Research Intern at **Microsoft Research** where I worked on LLM post-training to [improve math reasoning capabilities for optimization formulation](https://www.arxiv.org/abs/2509.22979). I also co-led [Future of Work with AI Agents](https://arxiv.org/abs/2506.06576) at Stanford. My work has been in ICLR, NeurIPS, COLM, Amazon Science, Stanford HAI, and more.
 
 I’ve also spent time at Joby Aviation and Rippling where I built transformer-based models leading to Ripplings’s first [AI product launch](https://www.rippling.com/blog/introducing-talent-signal).
 
