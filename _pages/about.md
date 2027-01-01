@@ -23,7 +23,7 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I’m a **ML Research Engineer at Apple**, working on search and information retrieval for Apple Media Products. I received my MS and BS in computer science from Stanford University, where I did research in the **Stanford NLP Group** under Dan Jurafsky & Diyi Yang, focussed on LLM alignment and human-centered AI. 
+I’m a **ML Research Engineer at Apple**, working on search and information retrieval for Apple Media Products. I received my MS and BS in computer science from Stanford University, where I did research in the **Stanford NLP Group** under Dan Jurafsky & Diyi Yang, focussed on LLM alignment and human-centered AI.
 
 Previously, I was a Research Intern at **Microsoft Research** where I worked on LLM post-training to [improve math reasoning capabilities](https://www.arxiv.org/abs/2509.22979). I also co-led [Future of Work with AI Agents](https://arxiv.org/abs/2506.06576) at Stanford, developing a novel framework to evaluate human–AI collaboration potential and misalignment. My work has been in ICLR, NeurIPS, Forbes, Amazon Science, and more.
 
@@ -31,7 +31,7 @@ I’ve also spent time at Joby Aviation and Rippling, where I built transformer-
 
 ## Updates
 
-- (Sept, 2026) Co-spoke at the Tapia Conference in Atlanta on the importance of undergraduate research. 
+- (Sept, 2026) Co-spoke at the Tapia Conference in Atlanta on the importance of undergraduate research.
 - (Jan, 2026) Our work on synthetic data generation for LLM Safety was presented at Amazon Science Trustworthy AI Symposium in NYC!
 - (Sept, 2025) Had a great summer at Microsoft Research as a Research Intern, working on post-training LLMs for optimization modeling!
 - (June, 2025) Co-presented at Stanford NLP Group on Future of Work with AI Agents.
