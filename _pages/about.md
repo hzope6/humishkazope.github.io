@@ -23,9 +23,9 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I’m a **graduating MS/BS student** in Computer Science & AI at Stanford University. At Stanford, I did research in the **Stanford NLP Group** (under Dan Jurafsky & Diyi Yang). My prior work has focussed on large language model alignment and evaluation, with a broader interest in how AI systems reason, collaborate, and interact with people.
+I’m a ML Research Engineer at Apple, working on search and information retrieval for Apple Media Products. I received my MS and BS in computer science from Stanford University, where I did research in the **Stanford NLP Group** under Dan Jurafsky & Diyi Yang, focussed on large language model alignment and human-centered AI. 
 
-This past summer, I was a Research Intern at **Microsoft Research**, where I worked on [improving LLM reasoning capabilities](https://www.arxiv.org/abs/2509.22979) through post-training and test-time scaling with domain expertise. I also co-led [Future of Work with AI Agents](https://arxiv.org/abs/2506.06576) at Stanford, developing a novel framework to evaluate human–AI collaboration potential and quantify misalignment between human needs and AI capabilities across occupational tasks. This work has been featured in Forbes, Stanford HAI, and Yahoo Finance.
+Previously, I was a Research Intern at Microsoft Research where I worked on post-training to [improve LLM mathematical reasoning capabilities](https://www.arxiv.org/abs/2509.22979). I also co-led [Future of Work with AI Agents](https://arxiv.org/abs/2506.06576) at Stanford, developing a novel framework to evaluate human–AI collaboration potential and misalignment. My work has been featured in ICLR, NeurIPS, Forbes, Amazon Science, and more.
 
 I’ve also spent time at Joby Aviation and Rippling, where I built transformer-based models leading to the company’s first [AI product launch](https://www.rippling.com/blog/introducing-talent-signal) featured in Bloomberg.
 
@@ -56,16 +56,16 @@ I’ve also spent time at Joby Aviation and Rippling, where I built transformer-
 
   <div style="flex: 1;">
     <h4 style="margin-top:0; font-size:1.05rem;">
-      OptiMind: Teaching LLMs to Think Like Optimization Experts
+      Multi-Turn RL Makes Small Language Model Competitive for Optimization Modeling
     </h4>
     <p>
-      Zeyi Chen*, Xinzhi Zhang*, <strong>Humishka Zope*</strong>, Hugo Barbalho, Konstantina Mellou, Marco Molinaro, Janardhan Kulkarni, Ishai Menache, Sirui Li*
+      Xinzhi Zhang, Zeyi Chen, Humishka Zope, Hugo Barbalho, Konstantina Mellou, Marco Molinaro, Janardhan (Jana) Kulkarni, Ishai Menache, Sirui Lui  
     </p>
     <p>
-      <a href="https://www.arxiv.org/abs/2509.22979">NeurIPS 2026</a> · September 2025
+      <a href="https://www.arxiv.org/abs/2509.22979">NeurIPS 2026</a>
     </p>
     <p>
-      A self-improving LLM framework that enhances optimization reasoning through post-training and test-time scaling with domain expertise, achieving state-of-the-art performance in optimization modeling.
+      A framework that trains a 20-billion-parameter model to reach frontier-level accuracy in translating natural-language problems into mathematical optimization code.
     </p>
   </div>
 </div>
@@ -89,10 +89,10 @@ I’ve also spent time at Joby Aviation and Rippling, where I built transformer-
       Verbalizing LLMs' Assumptions to Explain and Control Sycophancy
     </h4>
     <p>
-      Myra Cheng, Isabel Sieh, <strong>Humishka Zope</strong>, ..., Dan Jurafsky, Diyi Yang
+      Myra Cheng, Isabel Sieh, Humishka Zope, Sunny Yu, Lujain Ibrahim, Aryaman Arora, Jared Moore, Desmond Ong, Dan Jurafsky, Diyi Yang
     </p>
     <p>
-      <a href="https://arxiv.org/abs/2604.03058">COLM 2026</a> · April 2026
+      <a href="https://arxiv.org/abs/2604.03058">COLM 2026</a>
     </p>
     <p>
       Demonstrated that LLMs' verbalized assumptions about users are causally linked to sycophantic behavior. Introduced assumption probing methods using linear probes over internal model representations to interpret and steer social sycophancy.
