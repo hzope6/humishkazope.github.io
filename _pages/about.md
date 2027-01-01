@@ -25,17 +25,9 @@ latest_posts:
 
 I’m a **ML Research Engineer at Apple**, working on ML for search and information retrieval for Apple Media Products.
 
-I received my MS and BS in computer science from Stanford University, where I did research in **Stanford NLP Group** under Dan Jurafsky & Diyi Yang, focused on LLM alignment and social NLP. I was a Research Intern at **Microsoft Research** where I worked on LLM post-training to [improve math reasoning capabilities for optimization formulation](https://www.arxiv.org/abs/2509.22979). I also co-led [Future of Work with AI Agents](https://arxiv.org/abs/2506.06576) at Stanford, developing a novel framework to evaluate human–AI collaboration potential and misalignment. My work has been in ICLR, NeurIPS, Forbes, Amazon Science, and more.
+I received my MS and BS in computer science from Stanford University, where I did research in the **Stanford NLP Group** under Dan Jurafsky & Diyi Yang, focused on LLM alignment and social NLP. I was a Research Intern at **Microsoft Research** where I worked on LLM post-training to [improve math reasoning capabilities for optimization formulation](https://www.arxiv.org/abs/2509.22979). I also co-led [Future of Work with AI Agents](https://arxiv.org/abs/2506.06576) at Stanford. My work has been in ICLR, NeurIPS, Forbes, Amazon Science, and more.
 
 I’ve also spent time at Joby Aviation and Rippling where I built transformer-based models leading to Ripplings’s first [AI product launch](https://www.rippling.com/blog/introducing-talent-signal).
-
-## Updates
-
-- (Sept, 2026) Co-spoke at the Tapia Conference in Atlanta on the importance of undergraduate research.
-- (Jan, 2026) Our work on synthetic data generation for LLM Safety was presented at Amazon Science Trustworthy AI Symposium in NYC!
-- (Sept, 2025) Had a great summer at Microsoft Research as a Research Intern, working on post-training LLMs for optimization modeling!
-- (June, 2025) Co-presented at Stanford NLP Group on Future of Work with AI Agents.
-- (March, 2024) Honored to co-host the annual Faculty Dinner for [Stanford Women in Computer Science](https://stanfordwomenincomputerscience.com)!
 
 ## Papers
 
@@ -147,7 +139,7 @@ I’ve also spent time at Joby Aviation and Rippling where I built transformer-b
   <!-- Left: Image -->
 
   <div style="flex: 0 0 120px; text-align: center;">
-    <img src="https://raw.githubusercontent.com/hzope6/hzope6.github.io/main/assets/img/talent_signal.png" alt="Talent Signal" style="width:80%; border-radius:12px;">
+    <img src="https://raw.githubusercontent.com/hzope6/hzope6.github.io/main/assets/img/SafeSynth_poster.png" alt="SafeSynth" style="width:80%; border-radius:12px;">
   </div>
 
   <!-- Right: Text -->
@@ -166,3 +158,10 @@ I’ve also spent time at Joby Aviation and Rippling where I built transformer-b
 </div>
 
 </div>
+
+## Speaking
+
+- (Sept, 2026) Spoke in a panel at the Tapia Conference in Atlanta on the importance of undergraduate research.
+- (Jan, 2026) Our work on synthetic data generation for LLM Safety was presented at Amazon Science Trustworthy AI Symposium in NYC!
+- (June, 2025) Co-presented at Stanford NLP Group on Future of Work with AI Agents.
+- (March, 2024) Honored to co-host the annual Faculty Dinner for [Stanford Women in Computer Science](https://stanfordwomenincomputerscience.com)!
