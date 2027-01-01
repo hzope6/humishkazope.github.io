@@ -23,14 +23,15 @@ latest_posts:
   limit: 3 # leave blank to include all the blog posts
 ---
 
-I’m a ML Research Engineer at Apple, working on search and information retrieval for Apple Media Products. I received my MS and BS in computer science from Stanford University, where I did research in the **Stanford NLP Group** under Dan Jurafsky & Diyi Yang, focussed on large language model alignment and human-centered AI. 
+I’m a **ML Research Engineer at Apple**, working on search and information retrieval for Apple Media Products. I received my MS and BS in computer science from Stanford University, where I did research in the **Stanford NLP Group** under Dan Jurafsky & Diyi Yang, focussed on LLM alignment and human-centered AI. 
 
-Previously, I was a Research Intern at Microsoft Research where I worked on post-training to [improve LLM mathematical reasoning capabilities](https://www.arxiv.org/abs/2509.22979). I also co-led [Future of Work with AI Agents](https://arxiv.org/abs/2506.06576) at Stanford, developing a novel framework to evaluate human–AI collaboration potential and misalignment. My work has been featured in ICLR, NeurIPS, Forbes, Amazon Science, and more.
+Previously, I was a Research Intern at **Microsoft Research** where I worked on LLM post-training to [improve math reasoning capabilities](https://www.arxiv.org/abs/2509.22979). I also co-led [Future of Work with AI Agents](https://arxiv.org/abs/2506.06576) at Stanford, developing a novel framework to evaluate human–AI collaboration potential and misalignment. My work has been in ICLR, NeurIPS, Forbes, Amazon Science, and more.
 
 I’ve also spent time at Joby Aviation and Rippling, where I built transformer-based models leading to the company’s first [AI product launch](https://www.rippling.com/blog/introducing-talent-signal) featured in Bloomberg.
 
 ## Updates
 
+- (Sept, 2026) Co-spoke at the Tapia Conference in Atlanta on the importance of undergraduate research. 
 - (Jan, 2026) Our work on synthetic data generation for LLM Safety was presented at Amazon Science Trustworthy AI Symposium in NYC!
 - (Sept, 2025) Had a great summer at Microsoft Research as a Research Intern, working on post-training LLMs for optimization modeling!
 - (June, 2025) Co-presented at Stanford NLP Group on Future of Work with AI Agents.
@@ -59,7 +60,7 @@ I’ve also spent time at Joby Aviation and Rippling, where I built transformer-
       Multi-Turn RL Makes Small Language Model Competitive for Optimization Modeling
     </h4>
     <p>
-      Xinzhi Zhang, Zeyi Chen, Humishka Zope, Hugo Barbalho, Konstantina Mellou, Marco Molinaro, Janardhan (Jana) Kulkarni, Ishai Menache, Sirui Lui  
+      Xinzhi Zhang, Zeyi Chen, **Humishka Zope**, Hugo Barbalho, Konstantina Mellou, Marco Molinaro, Janardhan (Jana) Kulkarni, Ishai Menache, Sirui Li  
     </p>
     <p>
       <a href="https://www.arxiv.org/abs/2509.22979">NeurIPS 2026</a>
@@ -89,13 +90,13 @@ I’ve also spent time at Joby Aviation and Rippling, where I built transformer-
       Verbalizing LLMs' Assumptions to Explain and Control Sycophancy
     </h4>
     <p>
-      Myra Cheng, Isabel Sieh, Humishka Zope, Sunny Yu, Lujain Ibrahim, Aryaman Arora, Jared Moore, Desmond Ong, Dan Jurafsky, Diyi Yang
+      Myra Cheng, Isabel Sieh, **Humishka Zope**, Sunny Yu, Lujain Ibrahim, Aryaman Arora, Jared Moore, Desmond Ong, Dan Jurafsky, Diyi Yang
     </p>
     <p>
       <a href="https://arxiv.org/abs/2604.03058">COLM 2026</a>
     </p>
     <p>
-      Demonstrated that LLMs' verbalized assumptions about users are causally linked to sycophantic behavior. Introduced assumption probing methods using linear probes over internal model representations to interpret and steer social sycophancy.
+      Demonstrated that LLMs' verbalized assumptions about users are causally linked to sycophantic behavior. Used linear probes over internal model representations to interpret and steer social sycophancy.
     </p>
   </div>
 </div>
@@ -122,13 +123,11 @@ I’ve also spent time at Joby Aviation and Rippling, where I built transformer-
       Yijia Shao*, <strong>Humishka Zope*</strong>, Yucheng Jiang, Jiaxin Pei, David Nguyen, Erik Brynjolfsson, Diyi Yang
     </p>
     <p>
-      <a href="https://arxiv.org/abs/2506.06576">Preprint (in submission)</a> ·
-      <a href="https://futureofwork.saltlab.stanford.edu">Website</a> ·
-      <a href="https://huggingface.co/datasets/SALT-NLP/WORKBank">HuggingFace (~300+ monthly downloads)</a> ·
-      June 2025
+      <a href="https://arxiv.org/abs/2506.06576">ICLR 2027</a> ·
+      <a href="https://futureofwork.saltlab.stanford.edu">Website</a>
     </p>
     <p>
-      Developed a framework to measure human–AI collaboration potential and quantify misalignment between human needs and AI capabilities across occupational tasks. Built the <strong>WORKBank</strong> database to map desire–capability gaps, define the <em>Human Agency Scale</em>, and identify trends in demand for core human skills.
+      Developed a framework to measure human–AI collaboration potential and quantify misalignment between human needs and AI capabilities across occupational tasks. Built the WORKBank database to map desire–capability gaps and define the <em>Human Agency Scale</em>.
     </p>
     <p>
       <em>Featured in</em>
@@ -155,20 +154,13 @@ I’ve also spent time at Joby Aviation and Rippling, where I built transformer-
 
   <div style="flex: 1;">
     <h4 style="margin-top:0; font-size:1.05rem;">
-      Talent Signal: AI-Based Performance Management System
+      SafeSynth: Towards Multi-Agent Specialization for Synthetic Prompt Safety Data Augmentation in Low-Resource Data Settings
     </h4>
     <p>
-      Developed at <strong>Rippling</strong> as a <strong>Machine Learning Engineering Intern</strong>.
+      Amazon Science Trustworthy AI Symposium (Poster)
     </p>
     <p>
-      <em>
-        Launched publicly as a product in 2024 ·
-        <a href="https://www.rippling.com/blog/introducing-talent-signal">Blog Post</a> ·
-        <a href="https://www.bloomberg.com/news/articles/2024-09-25/rippling-introduces-ai-based-tool-to-evaluate-employee-performance?embedded-checkout=true">Bloomberg Coverage</a>
-      </em>
-    </p>
-    <p>
-      An AI-based performance management system leveraging transformer-based classification models to assess employee performance and support performance review workflows.
+      A multi-agent system to enhance synthetic data generation for harmful prompt detection, improving language model safety with limited supervision.
     </p>
   </div>
 </div>
