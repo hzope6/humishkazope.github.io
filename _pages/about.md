@@ -139,7 +139,7 @@ I’ve also spent time at Joby Aviation and Rippling where I built transformer-b
   <!-- Left: Image -->
 
   <div style="flex: 0 0 120px; text-align: center;">
-    <img src="https://raw.githubusercontent.com/hzope6/hzope6.github.io/main/assets/img/SafeSynth_poster.png" alt="SafeSynth" style="width:80%; border-radius:12px;">
+    <img src="https://raw.githubusercontent.com/hzope6/hzope6.github.io/main/assets/img/SafeSynth_poster.pptx" alt="SafeSynth" style="width:80%; border-radius:12px;">
   </div>
 
   <!-- Right: Text -->
