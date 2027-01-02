@@ -25,7 +25,7 @@ latest_posts:
 
 I’m a **ML Research Engineer at Apple**, working on ML for search and information retrieval. I graduated with my MS & BS from Stanford University, in Computer Science & AI.
 
-Previously, I was a Research Intern at **Microsoft Research** where I worked on LLM post-training to improve [math reasoning capabilities](https://www.arxiv.org/abs/2509.22979) for optimization formulation. At Stanford, I conducted research in the **Stanford NLP Group** under Dan Jurafsky & Diyi Yang, in LLM alignment and social NLP. I also co-led [Future of Work with AI Agents](https://arxiv.org/abs/2506.06576) at Stanford. I’ve had the honor of working on incredible projects featured in ICLR, NeurIPS, COLM, Amazon Science, Stanford HAI, and more.
+Previously, I was a Research Intern at **Microsoft Research** where I worked on LLM post-training to improve [math reasoning capabilities](https://www.arxiv.org/abs/2509.22979) for optimization formulation. At Stanford, I conducted research in the **Stanford NLP Group** under Dan Jurafsky & Diyi Yang, in LLM alignment and social NLP, and also co-led [Future of Work with AI Agents](https://arxiv.org/abs/2506.06576). I’ve had the honor of working on incredible projects featured in ICLR, NeurIPS, COLM, Amazon Science, Stanford HAI, and more.
 
 I’ve also spent time at Joby Aviation and Rippling where I built transformer-based models leading to Ripplings’s first [AI product launch](https://www.rippling.com/blog/introducing-talent-signal).
 
@@ -139,14 +139,14 @@ I’ve also spent time at Joby Aviation and Rippling where I built transformer-b
   <!-- Left: Image -->
 
   <div style="flex: 0 0 120px; text-align: center;">
-    <img src="https://raw.githubusercontent.com/hzope6/hzope6.github.io/main/assets/img/SafeSynth_poster.pptx" alt="SafeSynth" style="width:80%; border-radius:12px;">
+    <img src="https://raw.githubusercontent.com/hzope6/hzope6.github.io/main/assets/img/safesynth.png" alt="SafeSynth" style="width:80%; border-radius:12px;">
   </div>
 
   <!-- Right: Text -->
 
   <div style="flex: 1;">
     <h4 style="margin-top:0; font-size:1.05rem;">
-      SafeSynth: Towards Multi-Agent Specialization for Synthetic Prompt Safety Data Augmentation in Low-Resource Data Settings
+      SafeSynth: Towards Multi-Agent Specialization for Synthetic Prompt Safety Data Augmentation 
     </h4>
     <p>
       Amazon Science Trustworthy AI Symposium (Poster)
