@@ -159,7 +159,7 @@ I’ve also spent time at Joby Aviation and Rippling where I built transformer-b
 
 </div>
 
-## Speaking
+## News
 
 - (Sept, 2026) Spoke in a panel at the Tapia Conference in Atlanta on the importance of undergraduate research.
 - (Jan, 2026) Our work on synthetic data generation for LLM Safety was presented at Amazon Science Trustworthy AI Symposium in NYC!
